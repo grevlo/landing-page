@@ -27,8 +27,8 @@ const jsonBody = `{
   "clientName": "Acme Corporation",
   "websiteUrl": "https://acmecorp.co.uk",
   "period": {
-    "start": "2026-02-01",
-    "end": "2026-02-28"
+    "start": "2026-10-01",
+    "end": "2026-10-31"
   }
 }`;
 

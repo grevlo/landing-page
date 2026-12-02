@@ -40,7 +40,7 @@ npm test         # jest (__tests__/)
 
 ## Copy rules
 
-- en-GB spelling and formats throughout. (`<html lang>` is currently `en`.)
+- en-GB spelling and formats throughout. `<html lang="en-GB">` is set in `app/layout.tsx`.
 - Lead with the agency's pain (hours lost to manual monthly reporting), not with features.
 - Foreground flat-rate pricing: £49/month Starter (up to 15 client domains), £99/month Standard
   (unlimited), no per-client fees.

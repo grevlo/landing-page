@@ -3,7 +3,7 @@ import Link from "next/link";
 const stats = [
   {
     number: "£115,200*",
-    label: "Average annual cost of manual reporting*",
+    label: "Illustrative annual cost of manual reporting*",
   },
   {
     number: "57%",
@@ -18,7 +18,7 @@ const stats = [
 const bullets = [
   "Why UK agency margins fell below 40% for the first time",
   "Real cost breakdown across AgencyAnalytics, DashThis and Swydo at multiple scales",
-  "Why 57% of client churn is caused by poor communication not poor results",
+  "Why 57% of client churn is linked to poor communication, not poor results",
   "How automation converts a variable reporting cost into a fixed infrastructure cost",
 ];
 
@@ -56,7 +56,7 @@ export const WhitepaperPromoSection = () => {
 
         {/* Small print — asterisk disclosure, legal requirement */}
         <p className="text-xs text-gray-500 mb-10">
-          *Illustrative calculation, 2026 — based on 20 clients at £80/hr. See full report for methodology.
+          *Illustrative calculation, 2026: 20 clients, 6 hours per client per month, £80/hr. See full report for methodology.
         </p>
 
         {/* What's inside */}

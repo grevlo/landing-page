@@ -39,7 +39,7 @@ const faqs: { q: string; a: string; node?: React.ReactNode }[] = [
   },
   {
     q: "Does Grevlo include uptime monitoring?",
-    a: "Yes. Grevlo includes native uptime monitoring — something none of the major dashboard-based competitors offer. The report includes a 30-day availability log alongside PageSpeed scores and SSL status.",
+    a: "Reports include uptime, but Grevlo doesn't monitor your sites itself. Connect your own UptimeRobot account and each report pulls its uptime data from there, so uptime, PageSpeed scores and SSL status arrive together in one PDF.",
   },
   {
     q: "Isn't basic uptime monitoring enough?",

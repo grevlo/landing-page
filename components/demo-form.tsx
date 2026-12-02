@@ -194,7 +194,7 @@ export function DemoForm() {
         <p className="text-xs text-red-500">{errorMsg}</p>
       )}
       <p className="text-xs text-gray-400 text-center pt-1">
-        We don&apos;t store your details. Your report is generated in real time.
+        We keep a record of the website address and agency name you enter, and when you ran the report, so we can see how the demo is used. Your report is generated in real time.
       </p>
     </form>
   );

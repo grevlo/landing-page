@@ -106,7 +106,10 @@ describe('DemoForm — rendering', () => {
 
   it('renders the privacy note', () => {
     render(<DemoForm />)
-    expect(screen.getByText(/we don't store your details/i)).toBeInTheDocument()
+    expect(
+      screen.getByText(/we keep a record of the website address and agency name you enter, and when you ran the report/i)
+    ).toBeInTheDocument()
+    expect(screen.queryByText(/we don't store your details/i)).not.toBeInTheDocument()
   })
 })
 

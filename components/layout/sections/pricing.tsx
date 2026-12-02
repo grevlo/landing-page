@@ -39,7 +39,6 @@ export const PricingSection = () => {
               <tr className="border-b-2 border-[#1E3A8A]">
                 <th className="text-left py-3 px-4 font-semibold text-[#1E3A8A]">Platform</th>
                 <th className="text-left py-3 px-4 font-semibold text-[#1E3A8A]">Monthly Cost (25 clients)</th>
-                <th className="text-left py-3 px-4 font-semibold text-[#1E3A8A]">Uptime (from UptimeRobot), PageSpeed &amp; SSL in one PDF</th>
                 <th className="text-left py-3 px-4 font-semibold text-[#1E3A8A]">Architecture</th>
               </tr>
             </thead>
@@ -47,25 +46,21 @@ export const PricingSection = () => {
               <tr className="border-b border-gray-100">
                 <td className="py-3 px-4 text-[#2F3E46]">AgencyAnalytics</td>
                 <td className="py-3 px-4 text-[#2F3E46]">$625/month</td>
-                <td className="py-3 px-4 text-[#2F3E46]">No</td>
                 <td className="py-3 px-4 text-[#2F3E46]">Dashboard</td>
               </tr>
               <tr className="border-b border-gray-100">
                 <td className="py-3 px-4 text-[#2F3E46]">Swydo</td>
                 <td className="py-3 px-4 text-[#2F3E46]">$249/month</td>
-                <td className="py-3 px-4 text-[#2F3E46]">No</td>
                 <td className="py-3 px-4 text-[#2F3E46]">Dashboard</td>
               </tr>
               <tr className="border-b border-gray-100">
                 <td className="py-3 px-4 text-[#2F3E46]">DashThis</td>
                 <td className="py-3 px-4 text-[#2F3E46]">$324/month</td>
-                <td className="py-3 px-4 text-[#2F3E46]">No</td>
                 <td className="py-3 px-4 text-[#2F3E46]">Dashboard</td>
               </tr>
               <tr className="bg-[#1E3A8A]">
                 <td className="py-3 px-4 text-white font-semibold">Grevlo</td>
                 <td className="py-3 px-4 text-white font-semibold">£99/month (Standard)</td>
-                <td className="py-3 px-4 text-[#A3E635] font-semibold">Yes</td>
                 <td className="py-3 px-4 text-white font-semibold">Headless API</td>
               </tr>
             </tbody>
@@ -75,10 +70,10 @@ export const PricingSection = () => {
         {/* Mobile cards (below sm) */}
         <div className="flex flex-col gap-3 sm:hidden">
           {[
-            { name: "AgencyAnalytics", cost: "$625/month",    uptime: "No", arch: "Dashboard", grevlo: false },
-            { name: "Swydo",           cost: "$249/month",    uptime: "No", arch: "Dashboard", grevlo: false },
-            { name: "DashThis",        cost: "$324/month",    uptime: "No", arch: "Dashboard", grevlo: false },
-            { name: "Grevlo",          cost: "£99/month (Standard)", uptime: "Yes", arch: "Headless API", grevlo: true },
+            { name: "AgencyAnalytics", cost: "$625/month",           arch: "Dashboard",    grevlo: false },
+            { name: "Swydo",           cost: "$249/month",           arch: "Dashboard",    grevlo: false },
+            { name: "DashThis",        cost: "$324/month",           arch: "Dashboard",    grevlo: false },
+            { name: "Grevlo",          cost: "£99/month (Standard)", arch: "Headless API", grevlo: true },
           ].map((row) => (
             <div
               key={row.name}
@@ -90,10 +85,6 @@ export const PricingSection = () => {
               </p>
               <div className={`text-sm space-y-1 ${row.grevlo ? "text-white/90" : "text-[#2F3E46]"}`}>
                 <p><span className="font-medium">Cost:</span> {row.cost}</p>
-                <p>
-                  <span className="font-medium">Uptime (from UptimeRobot), PageSpeed &amp; SSL in one PDF:</span>{" "}
-                  <span className={row.grevlo ? "text-[#A3E635] font-semibold" : ""}>{row.uptime}</span>
-                </p>
                 <p><span className="font-medium">Architecture:</span> {row.arch}</p>
               </div>
             </div>

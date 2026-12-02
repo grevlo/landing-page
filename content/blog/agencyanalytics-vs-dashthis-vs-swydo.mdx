@@ -27,17 +27,17 @@ The problem is the pricing model.
 
 AgencyAnalytics charges per client. The entry-level Freelancer plan covers 5 clients at around $79/month. But once you scale beyond that, you're looking at the Agency tier — and for a realistic agency managing 25 retainer clients, you're spending approximately **$749/month**.
 
-That's before you factor in API access being locked behind the most expensive tier, the occasional data connector outages that users flag repeatedly on review platforms, and the fact that it does not natively monitor uptime or SSL certificate status. You need a separate tool for that.
+That's before you factor in API access being locked behind the most expensive tier and the occasional data connector outages that users flag repeatedly on review platforms. On the technical side, it does have Google PageSpeed and Lighthouse integrations.
 
-**Honest summary:** Good product, well-designed, works for marketing-focused agencies. The pricing model punishes growth and the lack of native infrastructure monitoring means you're still paying for UptimeRobot or Pingdom on top.
+**Honest summary:** Good product, well-designed, works for marketing-focused agencies. The pricing model punishes growth.
 
 ## DashThis
 
 DashThis prices by number of dashboards, with unlimited data sources on all plans. The interface is fast, the templates are solid, and it has loyal users who have been on the platform for years.
 
-The fundamental limitation is the same as AgencyAnalytics: it is a marketing data visualisation tool. It pulls from Google Analytics, Meta Ads, Google Ads. It does not monitor whether your client's site is actually up. It does not check SSL certificate expiry. For web agencies managing hosting and technical health alongside marketing performance, you are assembling a reporting picture from multiple tools.
+Like AgencyAnalytics, it is a marketing data visualisation tool, pulling from sources such as Google Analytics, Meta Ads and Google Ads.
 
-**Honest summary:** Well-executed dashboard tool for marketing data. Prices by number of dashboards with unlimited data sources included. No native uptime or SSL monitoring.
+**Honest summary:** Well-executed dashboard tool for marketing data. Prices by number of dashboards with unlimited data sources included.
 
 ## Swydo
 
@@ -45,13 +45,13 @@ Swydo is the most technically honest of the three in terms of what it is and wha
 
 The problem surfaces when you manage real-world agencies with multiple channels per client. A single client using Google Analytics, Google Ads, Facebook Ads, Instagram and LinkedIn counts as 5 data sources. With 20 clients at that profile, you are at 100+ sources — which at 2026 rates puts you around **$474/month** and climbing.
 
-Like the others, Swydo is a marketing reporting tool. No native uptime monitoring. No SSL checking. No headless API for programmatic integration.
+Like the others, Swydo is a marketing reporting tool, though it does have Pingdom (uptime) and PageSpeed Insights integrations.
 
-**Honest summary:** Best pricing model for agencies with simple, focused integrations. Costs become unpredictable quickly as you scale or add channels. No API for automation.
+**Honest summary:** Best pricing model for agencies with simple, focused integrations. Costs become unpredictable quickly as you scale or add channels.
 
 ## The Actual Numbers
 
-| Platform | Monthly Cost (25 clients) | Native Uptime / SSL | Architecture |
+| Platform | Monthly Cost (25 clients) | Uptime (from UptimeRobot), PageSpeed & SSL in one PDF | Architecture |
 | --- | --- | --- | --- |
 | AgencyAnalytics | ~$749/month | No | Dashboard |
 | Swydo | ~$474/month | No | Dashboard |
@@ -66,7 +66,7 @@ The common thread across all three platforms is that their costs scale with your
 
 This is fine when you're small. It becomes a problem when you're trying to grow.
 
-At 10 clients, $474/month for Swydo is probably justifiable. At 30 clients, you're over $700/month and still paying separately for uptime monitoring. At 50 clients, you're well over $1,000/month in reporting infrastructure alone.
+At 10 clients, $474/month for Swydo is probably justifiable. At 30 clients, you're over $700/month. At 50 clients, you're well over $1,000/month in reporting infrastructure alone.
 
 There's also the hidden cost nobody talks about: the non-billable hours spent manually assembling these reports. Even with the best dashboard tools, agency staff spend time logging in, checking connections, exporting data and compiling documents. Industry analysis puts this at 10–15 hours per week for agencies managing moderate client portfolios. At a conservative £80/hour billable rate, that's £800 to £1,200 per week in opportunity cost — every week, every month.
 
@@ -78,9 +78,9 @@ Grevlo doesn't replace AgencyAnalytics or DashThis for agencies that primarily n
 
 Grevlo is built for a different use case: web agencies managing hosting, technical performance and monthly site health reporting for retainer clients.
 
-The product is a headless REST API. You send a client URL. We return a fully branded, white-label PDF report covering:
+The product is a headless REST API. You send a client URL. We return one fully branded, white-label PDF covering uptime (from UptimeRobot), PageSpeed and SSL:
 
-- **Uptime** — 30-day availability log from UptimeRobot integration
+- **Uptime** — uptime percentage, outages and downtime for the reporting period, pulled from your own UptimeRobot account. Grevlo doesn't monitor sites itself.
 - **PageSpeed** — Core Web Vitals, mobile and desktop, from a live Lighthouse audit
 - **SSL** — Certificate validity, expiry date, issuer
 

@@ -21,8 +21,8 @@ export const ProblemSection = () => {
         </h2>
         <div className="space-y-4 text-lg text-[#2F3E46] leading-relaxed mb-12">
           <p>
-            Web agencies spend 3 to 4 hours every month manually pulling uptime
-            logs, running PageSpeed audits, and checking SSL certificates. The
+            Every month, web agencies lose time manually pulling uptime logs,
+            running PageSpeed audits, and checking SSL certificates. The
             tools that exist were built for marketing agencies tracking ad spend,
             not developers proving infrastructure value.
           </p>

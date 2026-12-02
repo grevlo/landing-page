@@ -44,7 +44,7 @@ export const WhatYouGetSection = () => {
             <div>
               <p className="font-semibold text-[#1E3A8A] mb-1">Uptime Log</p>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Show clients 99.8% availability without saying a word. 30-day availability record from real monitoring.
+                Show clients how reliably their site stays up, without saying a word. 30-day availability record from real monitoring.
               </p>
             </div>
           </div>

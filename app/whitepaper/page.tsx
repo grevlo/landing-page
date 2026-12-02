@@ -6,12 +6,12 @@ export const metadata: Metadata = {
   title:
     "The True Cost of Client Reporting in UK Web Agencies — Free Report | Grevlo",
   description:
-    "Free research report: UK web agencies managing 20 retainer clients lose over £115,000 per year in billable capacity to manual reporting. Download the 2026 analysis.",
+    "Free research report: an illustrative £115,200 a year in billable capacity lost to manual reporting (20 clients, 6 hours per client per month, £80/hr). Download the 2026 analysis.",
   openGraph: {
     title:
       "The True Cost of Client Reporting in UK Web Agencies — Free Report | Grevlo",
     description:
-      "Free research report: UK web agencies managing 20 retainer clients lose over £115,000 per year in billable capacity to manual reporting. Download the 2026 analysis.",
+      "Free research report: an illustrative £115,200 a year in billable capacity lost to manual reporting (20 clients, 6 hours per client per month, £80/hr). Download the 2026 analysis.",
     url: "https://grevlo.com/whitepaper",
     siteName: "Grevlo",
     locale: "en_GB",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title:
       "The True Cost of Client Reporting in UK Web Agencies — Free Report | Grevlo",
     description:
-      "Free research report: UK web agencies managing 20 retainer clients lose over £115,000 per year in billable capacity to manual reporting. Download the 2026 analysis.",
+      "Free research report: an illustrative £115,200 a year in billable capacity lost to manual reporting (20 clients, 6 hours per client per month, £80/hr). Download the 2026 analysis.",
   },
 };
 
@@ -47,12 +47,12 @@ const jsonLd = {
 const stats = [
   {
     number: "£115,200",
-    label: "Annual billable capacity lost to manual reporting",
-    source: "Based on 20 clients at £80/hr blended rate",
+    label: "Illustrative annual billable capacity lost to manual reporting",
+    source: "20 clients, 6 hours per client per month, £80/hr",
   },
   {
     number: "57%",
-    label: "of client churn caused by poor communication",
+    label: "of client churn linked to poor communication",
     source: "Focus Digital, 2025",
   },
   {
@@ -65,7 +65,7 @@ const stats = [
 const bullets = [
   "Why UK agency margins fell below 40% for the first time",
   "Real cost breakdown at 10, 25 and 50 clients across AgencyAnalytics, DashThis and Swydo",
-  "Why 57% of client churn is caused by poor communication not poor results",
+  "Why 57% of client churn is linked to poor communication, not poor results",
   "The automation dividend — what agencies actually save",
 ];
 

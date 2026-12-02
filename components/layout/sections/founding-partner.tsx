@@ -55,9 +55,6 @@ export const FoundingPartnerSection = () => {
             >
               Apply for a Founding Partner Spot
             </button>
-            <p className="text-sm text-white/60">
-              3 of 5 spots remaining.
-            </p>
           </div>
 
           {/* Founder profile */}

@@ -10,7 +10,7 @@ Every web agency managing maintenance retainers faces the same problem at the en
 
 Someone — usually a developer or account manager — manually checks whether each client site is fast, whether it's been up, and whether the SSL certificate is still valid. They paste the results into a Google Doc, add the client's logo, and send it over.
 
-It takes four to six hours per client. Across twenty retainer clients, that's up to 120 hours of non-billable work every single month.
+It's slow, repetitive work, and across a full list of retainer clients it adds up to a lot of non-billable time every single month.
 
 This post explains how to automate that process entirely using a headless reporting API — so the report generates itself, arrives in the client's inbox on the first of every month, and nobody on your team had to touch it.
 
@@ -20,7 +20,7 @@ Before automating anything, it's worth being precise about what a monthly site h
 
 **Uptime** — was the site available throughout the month? What was the uptime percentage? Were there any outages, and if so, when and for how long?
 
-**Performance** — how fast does the site load? This is increasingly important since Google's Core Web Vitals became a confirmed ranking factor. Clients want to know their mobile and desktop PageSpeed scores, and whether they're passing the three key metrics: Largest Contentful Paint, Cumulative Layout Shift, and Total Blocking Time.
+**Performance** — how fast does the site load? This is increasingly important since Google's Core Web Vitals became a confirmed ranking factor. Clients want to know their mobile and desktop PageSpeed scores, and whether they're passing the three key metrics: Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift.
 
 **SSL Certificate** — is the certificate valid? When does it expire? An expired SSL certificate takes the site offline and triggers browser security warnings. It's entirely preventable with the right monitoring in place.
 
@@ -171,7 +171,7 @@ Set up a scenario that:
 4. Saves the returned PDF to Google Drive
 5. Sends it via Gmail to the account manager
 
-The entire setup takes about 30 minutes and runs automatically every month without any manual intervention.
+Once it's set up, it runs automatically every month without any manual intervention.
 
 ### Option 3 — Zapier
 
@@ -179,7 +179,7 @@ Zapier works similarly to Make.com and may already be part of your agency's tech
 
 ## What the Client Receives
 
-The output is a fully branded PDF with your agency's logo, colours and contact details on every page. The client sees your branding — not Grevlo's.
+The output is a fully branded PDF with your agency's logo, colours and contact details on every page.
 
 Page 1 covers the summary — uptime percentage for the month, mobile and desktop PageSpeed scores, and SSL certificate status with expiry date. Each metric has a plain English status label: Excellent, Good, Action Recommended.
 
@@ -193,7 +193,7 @@ If a developer or account manager spends four hours per client per month on site
 
 Grevlo starts at £49/month for up to 15 clients. For a twenty-client agency on the Standard plan at £99/month, the return is immediate.
 
-More importantly, the reports arrive before the client asks. Industry analysis consistently identifies poor communication as the leading cause of agency client churn — ahead of actual performance issues.
+More importantly, the reports arrive before the client asks.
 
 A report in the client's inbox on the first of every month is proof that you're on top of their site without them having to chase you.
 

@@ -21,19 +21,19 @@ I built Grevlo because I got tired of watching this happen. Before getting into 
 
 ## AgencyAnalytics
 
-AgencyAnalytics is the market leader for a reason. The dashboards are genuinely clean, the integrations are broad (80+ platforms), and the white-labelling is solid. For an agency that primarily manages Google Ads and Meta campaigns, it does the job well.
+AgencyAnalytics is the market leader for a reason. The dashboards are genuinely clean, the integrations are broad, and the white-labelling is solid. For an agency that primarily manages Google Ads and Meta campaigns, it does the job well.
 
 The problem is the pricing model.
 
-AgencyAnalytics charges per client. The entry-level Freelancer plan covers 5 clients at around $79/month. But once you scale beyond that, you're looking at the Agency tier — and for a realistic agency managing 25 retainer clients, you're spending approximately **$749/month**.
+AgencyAnalytics charges per client. For a realistic agency managing 25 retainer clients, the Core tier comes to around **$625/month**, and every new client adds to it.
 
-That's before you factor in API access being locked behind the most expensive tier and the occasional data connector outages that users flag repeatedly on review platforms. On the technical side, it does have Google PageSpeed and Lighthouse integrations.
+On the technical side, it does have Google PageSpeed and Lighthouse integrations.
 
 **Honest summary:** Good product, well-designed, works for marketing-focused agencies. The pricing model punishes growth.
 
 ## DashThis
 
-DashThis prices by number of dashboards, with unlimited data sources on all plans. The interface is fast, the templates are solid, and it has loyal users who have been on the platform for years.
+DashThis prices by number of dashboards, with unlimited data sources on all plans. For 25 clients on the Business plan, that comes to around **$324/month**. The interface is fast, the templates are solid, and it has loyal users who have been on the platform for years.
 
 Like AgencyAnalytics, it is a marketing data visualisation tool, pulling from sources such as Google Analytics, Meta Ads and Google Ads.
 
@@ -51,14 +51,14 @@ Like the others, Swydo is a marketing reporting tool, though it does have Pingdo
 
 ## The Actual Numbers
 
-| Platform | Monthly Cost (25 clients) | Uptime (from UptimeRobot), PageSpeed & SSL in one PDF | Architecture |
-| --- | --- | --- | --- |
-| AgencyAnalytics | ~$749/month | No | Dashboard |
-| Swydo | ~$474/month | No | Dashboard |
-| DashThis | Per dashboard | No | Dashboard |
-| **Grevlo** | **from £49/month** | **Yes** | **Headless API** |
+| Platform | Monthly Cost (25 clients) | Architecture |
+| --- | --- | --- |
+| AgencyAnalytics | $625/month | Dashboard |
+| Swydo | $249/month | Dashboard |
+| DashThis | $324/month | Dashboard |
+| **Grevlo** | **£99/month (Standard)** | **Headless API** |
 
-*Competitor pricing estimated based on publicly available information, April 2026. Actual costs vary by usage. Competitor prices shown in USD.*
+*Pricing verified directly from provider websites, April 2026. Verify current pricing at agencyanalytics.com, dashthis.com and swydo.com before making purchasing decisions. Monthly billing, 25 retainer clients. AgencyAnalytics Core tier. DashThis Business Plan. Swydo based on 2 data sources per client. Grevlo is priced in GBP; all competitor prices are in USD.*
 
 ## Why Static Pricing Matters
 
@@ -66,9 +66,9 @@ The common thread across all three platforms is that their costs scale with your
 
 This is fine when you're small. It becomes a problem when you're trying to grow.
 
-At 10 clients, $474/month for Swydo is probably justifiable. At 30 clients, you're over $700/month. At 50 clients, you're well over $1,000/month in reporting infrastructure alone.
+At 20 clients with five channels each, $474/month for Swydo is probably justifiable. Every client or channel you add after that puts the bill up again.
 
-There's also the hidden cost nobody talks about: the non-billable hours spent manually assembling these reports. Even with the best dashboard tools, agency staff spend time logging in, checking connections, exporting data and compiling documents. Industry analysis puts this at 10–15 hours per week for agencies managing moderate client portfolios. At a conservative £80/hour billable rate, that's £800 to £1,200 per week in opportunity cost — every week, every month.
+There's also the hidden cost nobody talks about: the non-billable hours spent manually assembling these reports. Even with the best dashboard tools, agency staff spend time logging in, checking connections, exporting data and compiling documents. Every one of those hours is an hour that isn't billed to a client, every month.
 
 The software subscription is the visible cost. The labour is the invisible one.
 
@@ -84,7 +84,7 @@ The product is a headless REST API. You send a client URL. We return one fully b
 - **PageSpeed** — Core Web Vitals, mobile and desktop, from a live Lighthouse audit
 - **SSL** — Certificate validity, expiry date, issuer
 
-Your agency's branding is set up once. Every subsequent report requires a single API call. The PDF lands with your logo, your colours, your contact details. There is no Grevlo branding on the output.
+Your agency's branding is set up once. Every subsequent report requires a single API call. The PDF lands with your logo, your colours, your contact details. Your agency's branding is on every page.
 
 The pricing starts at £49/month flat (Starter, up to 15 clients) or £99/month (Standard, unlimited clients). No per-data-source fees.
 
